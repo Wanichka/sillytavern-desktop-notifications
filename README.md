@@ -1,2 +1,16 @@
-# sillytavern-desktop-notifications
-Windows notifications for completed and failed SillyTavern generations.
+# Уведомления Windows для SillyTavern
+
+Расширение показывает системное уведомление, когда ответ готов или генерация завершилась ошибкой. Уведомления появляются, пока вкладка SillyTavern вне фокуса. Ручная остановка проходит тихо. Содержимое переписки в уведомления не попадает.
+
+## Установка
+
+1. Откройте **Расширения → Install extension**.
+2. Вставьте ссылку на репозиторий.
+
+   ```text
+   https://github.com/Wanichka/sillytavern-desktop-notifications
+   ```
+
+3. Откройте **Расширения → Уведомления Windows**, нажмите **Включить и проверить** и разрешите уведомления в браузере.
+
+Проверено на событиях SillyTavern 1.19.1. Для уведомлений нужен настольный браузер с поддержкой Notifications API. Откройте SillyTavern по локальному адресу `http://localhost:порт` или по HTTPS и держите вкладку открытой.
